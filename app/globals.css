@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0e21a0;
+  --color-secondary: #4d2fb2;
+}
+
+:root {
+  scroll-behavior: smooth;
+
+}
+
+body {
+  scroll-behavior: smooth;
+}
